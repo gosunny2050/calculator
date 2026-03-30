@@ -2,6 +2,10 @@
 
 A beautiful and functional calculator app built with React frontend and Python Flask backend.
 
+## 🚀 Live Demo
+
+**GitHub Pages:** [https://gosunny2050.github.io/calculator](https://gosunny2050.github.io/calculator)
+
 ## Features
 
 - ✨ Beautiful gradient UI with smooth animations
